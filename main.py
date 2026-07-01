@@ -18,7 +18,6 @@ def main():
 
     # initialise sprites
     player = Player(SCREEN_WIDTH / 2, SCREEN_HEIGHT / 2)
-    print(f"this is the player object -> {player}")
 
     # game play loop
     while True:
@@ -27,6 +26,7 @@ def main():
             if event.type == pygame.QUIT:
                 return
         screen.fill("black")
+        player.update(dt)
         player.draw(screen)
         pygame.display.flip()
         dt = clock.tick(60) / 1000
