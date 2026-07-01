@@ -1,6 +1,6 @@
 import pygame
 from logger import log_state
-from constants import SCREEN_HEIGHT, SCREEN_WIDTH
+from constants import *
 from player import Player
 from asteroid import Asteroid
 from asteroidfield import AsteroidField
