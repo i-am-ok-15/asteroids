@@ -33,6 +33,7 @@ def main():
 
     # initialise individual sprites
     player =  Player(SCREEN_WIDTH / 2, SCREEN_HEIGHT / 2)
+    asteroidfield = AsteroidField()
 
     # game play loop
     while True:
